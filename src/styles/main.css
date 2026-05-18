@@ -1,0 +1,14 @@
+/* Глобальные стили и анимации */
+body {
+  font-family: 'Arsenal', sans-serif;
+}
+
+/* Кастомные классы, если нужно */
+.project-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.project-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Адаптив уже обеспечен утилитами Windi в компонентах */

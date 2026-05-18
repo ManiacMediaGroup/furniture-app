@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "tovar_name": "Ручка мебельная золото",
+    "tovar_kol": 150,
+    "tovar_link": "https://example.com/ruchka-zoloto"
+  },
+  {
+    "id": 2,
+    "tovar_name": "Петля дверная скрытая",
+    "tovar_kol": 80,
+    "tovar_link": ""
+  },
+  {
+    "id": 3,
+    "tovar_name": "Направляющая для ящиков",
+    "tovar_kol": 200,
+    "tovar_link": "https://example.com/napravlyayshie"
+  },
+  {
+    "id": 4,
+    "tovar_name": "Столешница 3000x600 мм",
+    "tovar_kol": 12,
+    "tovar_link": "https://example.com/stoleshnica"
+  },
+  {
+    "id": 5,
+    "tovar_name": "Фасад МДФ глянцевый",
+    "tovar_kol": 45,
+    "tovar_link": ""
+  },
+  {
+    "id": 6,
+    "tovar_name": "Газ-лифт для шкафа",
+    "tovar_kol": 120,
+    "tovar_link": "https://example.com/gaslift"
+  },
+  {
+    "id": 7,
+    "tovar_name": "LED-подсветка 2 метра",
+    "tovar_kol": 95,
+    "tovar_link": ""
+  },
+  {
+    "id": 8,
+    "tovar_name": "Ножки регулируемые 100 мм",
+    "tovar_kol": 300,
+    "tovar_link": "https://example.com/nozhki"
+  },
+  {
+    "id": 9,
+    "tovar_name": "Оргалит для задней стенки",
+    "tovar_kol": 60,
+    "tovar_link": ""
+  },
+  {
+    "id": 10,
+    "tovar_name": "Ручка скоба матовая",
+    "tovar_kol": 180,
+    "tovar_link": "https://example.com/ruchka-skoba"
+  }
+]
